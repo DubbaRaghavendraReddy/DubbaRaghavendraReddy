@@ -4,7 +4,7 @@
 
 ### Aspiring Software Engineer | Future Full Stack & AI Engineer
 
-[![GitHub](https://img.shields.io/badge/GitHub-DubbaRaghavendraReddy-181717?style=for-the-badge&logo=github)](https://github.com/DubbaRaghavendraReddy)
+[![GitHub](https://img.shields.io/badge/GitHub-DubbaRaghavendraReddy-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/DubbaRaghavendraReddy)
 
 ![Profile Views](https://komarev.com/ghpvc/?username=DubbaRaghavendraReddy&style=for-the-badge&color=blue)
 
@@ -52,14 +52,22 @@ I'm an aspiring software engineer on a structured journey to develop strong engi
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 
-### Currently Learning
+### Exploring & Upcoming Stack
 
-![Full Stack](https://img.shields.io/badge/Full_Stack-Development-blue?style=for-the-badge)
-![AI](https://img.shields.io/badge/AI-Machine_Learning-purple?style=for-the-badge)
-![Cybersecurity](https://img.shields.io/badge/Cybersecurity-Learning-red?style=for-the-badge)
-![Cloud](https://img.shields.io/badge/Cloud-Computing-orange?style=for-the-badge)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
+![OpenAI](https://img.shields.io/badge/Generative_AI-412991?style=for-the-badge&logo=openai&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![AWS](https://img.shields.io/badge/Cloud_&_DevOps-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white)
+![Kali Linux](https://img.shields.io/badge/Cybersecurity-557C94?style=for-the-badge&logo=kalilinux&logoColor=white)
 
 ---
 
@@ -68,6 +76,8 @@ I'm an aspiring software engineer on a structured journey to develop strong engi
 <div align="center">
 
 ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=DubbaRaghavendraReddy&show_icons=true&theme=tokyonight&hide_border=true)
+
+![GitHub Streak](https://streak-stats.demolab.com/?user=DubbaRaghavendraReddy&theme=tokyonight&hide_border=true)
 
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=DubbaRaghavendraReddy&layout=compact&theme=tokyonight&hide_border=true)
 
