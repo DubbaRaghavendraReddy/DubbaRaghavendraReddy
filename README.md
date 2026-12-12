@@ -1,4 +1,3 @@
-
 <div align="center">
 
 # Hi, I'm Raghavendra Reddy 👋
@@ -71,6 +70,20 @@ I'm an aspiring software engineer on a structured journey to develop strong engi
 ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=DubbaRaghavendraReddy&show_icons=true&theme=tokyonight&hide_border=true)
 
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=DubbaRaghavendraReddy&layout=compact&theme=tokyonight&hide_border=true)
+
+</div>
+
+---
+
+## 🐍 Contribution Snake
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/DubbaRaghavendraReddy/DubbaRaghavendraReddy/output/github-contribution-grid-snake-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/DubbaRaghavendraReddy/DubbaRaghavendraReddy/output/github-contribution-grid-snake.svg">
+  <img alt="github contribution snake" src="https://raw.githubusercontent.com/DubbaRaghavendraReddy/DubbaRaghavendraReddy/output/github-contribution-grid-snake.svg">
+</picture>
 
 </div>
 
